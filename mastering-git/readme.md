@@ -1,0 +1,11 @@
+git init = initializes Git into your project
+git add ./ = adds all files to staging
+git status = shows the status of your files
+git commit -m "message" = commits the staged files with a message
+git log = shows the logs of your committed files
+git remote add origin <link> = adds remote repo
+git push -u origin main = pushes all committed files to maim branch
+git branch <branch-name> = creates new branch
+git checkout <branch-name> = switches to different branch
+git checkout -b <branch-name> = create branch and immediately 
+git branch <new-branch> <source-branch> = creates new branch from a source branch
